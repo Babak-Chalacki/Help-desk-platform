@@ -5,6 +5,9 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Modules\Admin\Database\Seeders\AdminRolePermissionSeeder;
+use Modules\Admin\Database\Seeders\CreateSupperAdminSeeder;
+use Modules\Admin\Database\Seeders\SuperAdminRolePermissionSeeder;
 use Modules\Product\Database\Seeders\ProductSeeder;
 
 class DatabaseSeeder extends Seeder
@@ -20,5 +23,9 @@ class DatabaseSeeder extends Seeder
             $this->call([
                 ProductSeeder::class,
             ]);
+            $this->call(AdminRolePermissionSeeder::class);
+            $this->call(SuperAdminRolePermissionSeeder::class);
+            $this->call(CreateSupperAdminSeeder::class);
     }
+
 }
