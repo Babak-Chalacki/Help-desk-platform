@@ -5,7 +5,7 @@ import PasswordInput from '@/Components/Auth/Partials/PasswordInput.vue'
 import PrimaryButton from '@/Components/Auth/Partials/PrimaryButton.vue'
 
 const props = defineProps({
-    action: { type: String, default: '/login' },
+    action: { type: String, default: route('login') },
 })
 
 const form = useForm({
