@@ -30,9 +30,4 @@ class AuthController extends Controller
         return $this->adminAuthService->logout();
     }
 
-    public function dashboard(): Response
-    {
-        return $this->adminAuthService->dashboard();
-    }
-}        return Inertia::render('Dashboard');
-
+}

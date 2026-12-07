@@ -39,12 +39,7 @@ class AdminAuthService implements AdminAuthServiceInterface
 
         $request->session()->regenerate();
 
-        return redirect()->intended(route('admin.dashboard'));
-    }
-
-    public function dashboard(): Response
-    {
-        return Inertia::render('Admin/Dashboard');
+        return redirect()->intended(route('filament.admin.pages.dashboard'));
     }
 
     public function logout(): RedirectResponse
