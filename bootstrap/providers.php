@@ -1,11 +1,8 @@
 <?php
 
-use App\Providers\AppServiceProvider;
-use Modules\Admin\Providers\AdminServiceProvider;
-use Modules\Product\Providers\ProductServiceProvider;
-
 return [
-    AppServiceProvider::class,
-    ProductServiceProvider::class,
-    AdminServiceProvider::class,
+    App\Providers\AppServiceProvider::class,
+    App\Providers\Filament\AdminPanelProvider::class,
+    Modules\Admin\Providers\AdminServiceProvider::class,
+    Modules\Product\Providers\ProductServiceProvider::class,
 ];

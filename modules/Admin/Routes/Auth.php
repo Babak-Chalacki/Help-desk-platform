@@ -21,11 +21,6 @@ Route::middleware('web')->prefix('admin')->name('admin.')->group(function () {
 
         Route::any('/logout',[AuthController::class, 'logout'])
             ->name('logout');
-
-        Route::get('/dashboard', [AuthController::class, 'dashboard'])
-            ->name('dashboard')
-            ->middleware('permission:dashboard index');
-
     });
 
 });

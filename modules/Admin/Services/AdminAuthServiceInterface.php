@@ -20,8 +20,4 @@ interface AdminAuthServiceInterface
      */
     public function logout(): mixed;
 
-    /**
-     * @return Response
-     */
-    public function dashboard(): Response;
 }
