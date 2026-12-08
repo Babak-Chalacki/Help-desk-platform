@@ -9,6 +9,7 @@ use Modules\Admin\Database\Seeders\AdminRolePermissionSeeder;
 use Modules\Admin\Database\Seeders\CreateSupperAdminSeeder;
 use Modules\Admin\Database\Seeders\SuperAdminRolePermissionSeeder;
 use Modules\Product\Database\Seeders\ProductSeeder;
+use Modules\Ticket\Database\Seeders\TicketSeeder;
 
 class DatabaseSeeder extends Seeder
 {
@@ -26,6 +27,7 @@ class DatabaseSeeder extends Seeder
             $this->call(AdminRolePermissionSeeder::class);
             $this->call(SuperAdminRolePermissionSeeder::class);
             $this->call(CreateSupperAdminSeeder::class);
+            $this->call(TicketSeeder::class);
     }
 
 }
