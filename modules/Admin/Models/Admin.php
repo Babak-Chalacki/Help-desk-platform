@@ -3,7 +3,9 @@
 namespace Modules\Admin\Models;
 
 use Filament\Panel;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
+use Modules\Ticket\Models\TicketMessage;
 use Spatie\Permission\Traits\HasRoles;
 use Filament\Models\Contracts\FilamentUser;
 
@@ -38,5 +40,10 @@ class Admin extends Authenticatable implements FilamentUser
     public function canAccessPanel(Panel $panel): bool
     {
         return $panel->getId() === 'admin' && $this->hasPermissionTo('dashboard index','admin');
+    }
+
+    public function TicketMessages(): HasMany
+    {
+        return $this->hasMany(TicketMessage::class,'admin_id');
     }
 }
