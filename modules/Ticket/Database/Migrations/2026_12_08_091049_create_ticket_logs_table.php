@@ -14,7 +14,7 @@ return new class extends Migration
     {
         Schema::create('ticket_logs', function (Blueprint $table) {
             $table->id();
-            $table->enum('latest_status', TicketStatusEnum::getArray());
+            $table->enum('latest_status', TicketStatusEnum::getArray())->nullable();
             $table->enum('current_status', TicketStatusEnum::getArray());
             $table->foreignId('ticket_id')->constrained('tickets');
             $table->timestamps();

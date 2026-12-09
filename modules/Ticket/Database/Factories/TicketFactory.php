@@ -26,6 +26,7 @@ class TicketFactory extends Factory
             'status' => fake()->randomElement(
                 TicketStatusEnum::getArray()
             ),
+            'created_at' => fake()->dateTimeBetween('-30 days', 'now'),
         ];
     }
 }
